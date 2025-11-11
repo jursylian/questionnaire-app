@@ -1,0 +1,14 @@
+.question {
+  text-align: left;
+  margin: 20px 0;
+}
+
+.options {
+  margin-left: 15px;
+}
+
+.option {
+  display: block;
+  margin: 5px 0;
+  font-size: 16px;
+}
